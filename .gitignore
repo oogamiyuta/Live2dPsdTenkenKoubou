@@ -1,0 +1,6 @@
+bin/
+obj/
+publish/
+selftest-output/
+selftest-output.txt
+*.user
